@@ -27,52 +27,33 @@ Building modern web applications, scalable backend systems, and exploring cloud 
 
 ---
 
-## 🛠️ Technical Skills
+\<h2 align="center">🛠️ TECHNICAL SKILLS & TECHNOLOGIES\</h2>
 
-### 💻 Programming Languages
+\<p align="center">   \<i>Technologies and tools I use to build modern applications and scalable solutions.\</i> \</p>
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+\<h3 align="center">💻 Programming Languages\</h3> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" /> \</p>
 
-### 🎨 Frontend Development
+\<h3 align="center">🎨 Frontend Development\</h3> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,react,redux,tailwind,vite](https://skillicons.dev/icons?i=html,css,react,redux,tailwind,vite)" /> \</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+\<h3 align="center">⚙️ Backend Development\</h3> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-black?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socket.io\&logoColor=white)" /> \</p>
 
-### ⚙️ Backend Development
+\<h3 align="center">🗄️ Database & Storage\</h3> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" /> \</p>
 
-![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-black?style=for-the-badge&logo=socket.io&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+\<h3 align="center">☁️ Cloud Computing & DevOps\</h3>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,nginx](https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,nginx)" />
+\</p>
 
-### 🗄️ Database
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### ☁️ Cloud & DevOps
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-
-### 🔧 Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+\<h3 align="center">🔧 Development Tools\</h3>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,bash](https://skillicons.dev/icons?i=git,github,vscode,postman,bash)" />
+\</p>
 
 ---
 
+\<p align="center">
+&#x20; \<b>🚀 Full Stack Development | ☁️ Cloud Computing | ⚡ DevOps\</b>
+\</p>
 ## 🚀 Featured Projects
 
 ### 🛒 Ecommerce Platform
