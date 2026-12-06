@@ -1,242 +1,167 @@
-\<!-- HEADER -->
+# 👋 Hi, I'm Jhunna Kumar
 
-\<div align="center">
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=27&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;AWS+%7C+Linux+%7C+Docker;Always+Learning+New+Technologies)
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=00C4FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=30\&pause=1000\&color=00C4FF\&center=true\&vCenter=true\&width=750\&lines=Hi+%F0%9F%91%8B%2C+I)'m+Jhunna+Kumar;Full+Stack+Developer+%F0%9F%92%BB;MERN+Stack+Developer+%F0%9F%9A%80;Cloud+%26+DevOps+Enthusiast+%E2%98%81%EF%B8%8F;Always+Learning+New+Technologies+%F0%9F%94%A5" alt="Typing SVG" />
+### 🚀 Full Stack Developer | MERN Stack | Cloud & DevOps
 
-\<h3>🚀 Full Stack Developer | MERN Stack | AWS | DevOps\</h3>
-
-\<p>
 Building modern web applications, scalable backend systems, and exploring cloud technologies.
-\</p>
 
-\<a href="[https://github.com/jhunnaroy](https://github.com/jhunnaroy)">
-\<img src="[https://komarev.com/ghpvc/?username=jhunnaroy&label=Profile%20Views&color=00C4FF&style=for-the-badge](https://komarev.com/ghpvc/?username=jhunnaroy\&label=Profile%20Views\&color=00C4FF\&style=for-the-badge)" alt="Profile Views"/>
-\</a>
-
-\<a href="[https://github.com/jhunnaroy?tab=followers](https://github.com/jhunnaroy?tab=followers)">
-\<img src="[https://img.shields.io/github/followers/jhunnaroy?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/jhunnaroy?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers"/>
-\</a>
-
-\</div>
+![Profile Views](https://komarev.com/ghpvc/?username=jhunnaroy&color=blue&style=flat-square)
+![GitHub Followers](https://img.shields.io/github/followers/jhunnaroy?style=flat-square&color=blue)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 👋 Hi, I'm **Jhunna Kumar**, a passionate Full Stack Developer.
-- 🎓 Completed **B.Tech in Artificial Intelligence & Machine Learning (AIML)** from JIET.
-- 📊 Academic Performance: **8.12 CGPA**.
-- 💻 Interested in building real-world applications and scalable web solutions.
-- 🌐 Experienced in **MERN Stack Development**.
-- ☁️ Exploring **AWS Cloud Computing and DevOps Engineering**.
-- 🐧 Working with Linux, Docker, Kubernetes, and Git.
-- 🎯 Focused on problem-solving, clean code, and continuous learning.
+- 🎓 B.Tech in Artificial Intelligence & Machine Learning from JIET.
+- 📊 CGPA: 8.12
+- 💻 Full Stack Developer specializing in MERN.
+- ☁️ Learning AWS Cloud and DevOps.
+- 🐧 Working with Linux, Docker and Kubernetes.
+- 🔥 Passionate about building real-world applications.
+- 🎯 Always learning and improving my development skills.
 
 📍 West Champaran, Bihar, India
 
-📩 **Email:** [jhunnakumarbth2003@gmail.com](mailto\:jhunnakumarbth2003@gmail.com)
+📧 Email: jhunnakumarbth2003@gmail.com
 
 ---
 
-## ⚒️ Tech Stack & Skills
+## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" />
-\</p>
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 🎨 Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,redux,tailwind,vite](https://skillicons.dev/icons?i=html,css,react,redux,tailwind,vite)" />
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ### ⚙️ Backend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-black?style=for-the-badge&logo=socket.io&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-- RESTful APIs
-- JWT Authentication
-- Session Management
-- Socket.IO
-- bcrypt
-- CRUD Operations
+### 🗄️ Database
 
-### 🗄️ Database & Storage
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,redis](https://skillicons.dev/icons?i=mongodb,mysql,redis)" />
-\</p>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### ☁️ Cloud & DevOps
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,nginx](https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,nginx)" />
-\</p>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
-- AWS EC2
-- AWS S3
-- AWS IAM
-- AWS VPC
-- VPC Peering
-- Docker Containers
-- Kubernetes Fundamentals
-- Linux Commands & Administration
-- Cloud Infrastructure
+### 🔧 Tools
 
-### 🛠️ Tools & Platforms
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,bash](https://skillicons.dev/icons?i=git,github,vscode,postman,bash)" />
-\</p>
-
-- Git & GitHub
-- Postman
-- Render
-- VS Code
-- WSL Ubuntu
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🛒 1. Ecommerce Platform
+### 🛒 Ecommerce Platform
 
-**Tech Stack:** React.js | Node.js | Express.js | MongoDB | Redux | Tailwind CSS
+**MERN Stack | React | Node.js | Express | MongoDB**
 
-- Developed a full-stack e-commerce application.
-- Implemented JWT authentication and authorization.
-- Built product management and shopping cart functionality.
-- Integrated payment gateway and Cloudinary.
-- Developed REST APIs and admin dashboard.
-- Deployed using Render and MongoDB Atlas.
+- Full-stack e-commerce application.
+- JWT authentication and authorization.
+- Product and order management.
+- Shopping cart functionality.
+- Payment gateway integration.
+- Admin dashboard and REST APIs.
 
-🔗 **GitHub:** [https://github.com/jhunnaroy/Ecommerce](https://github.com/jhunnaroy/Ecommerce)
+🔗 [View Project on GitHub](https://github.com/jhunnaroy/Ecommerce)
 
----
+### 💬 Real-Time Chat Application
 
-### 💬 2. Real-Time Chat Application
+**MERN Stack | Socket.IO | JWT | Cloudinary**
 
-**Tech Stack:** React.js | Node.js | Express.js | MongoDB | Socket.IO | Tailwind CSS
+- Real-time one-to-one messaging.
+- Online/offline user status.
+- JWT authentication.
+- Image sharing.
+- Zustand state management.
 
-- Developed a real-time messaging application.
-- Implemented one-to-one messaging using Socket.IO.
-- Added JWT-based authentication.
-- Implemented online/offline user status.
-- Integrated Cloudinary for media uploads.
-- Used Zustand for state management.
+🔗 [View Project on GitHub](https://github.com/jhunnaroy/Chat-App)
 
-🔗 **GitHub:** [https://github.com/jhunnaroy/Chat-App](https://github.com/jhunnaroy/Chat-App)
+### ☁️ Cloud Cost Optimization Platform
 
----
+**React | Node.js | MongoDB | AWS SDK**
 
-### ☁️ 3. Cloud Cost Optimization Platform
-
-**Tech Stack:** React.js | Node.js | Express.js | MongoDB | AWS SDK
-
-- Developed a cloud cost monitoring platform.
-- Implemented cloud account integration.
-- Added idle resource detection.
-- Built budget monitoring and alert functionality.
-- Created dashboards for monitoring cloud expenses.
+- Cloud cost monitoring.
+- Idle resource detection.
+- Budget monitoring and alerts.
+- Cloud resource management.
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
-### 💻 MERN Stack Developer Intern – Cognifyz Technologies
+### MERN Stack Developer Intern — Cognifyz Technologies
 
 📍 Nagpur, Maharashtra
 
-- Worked on real-world full-stack web development projects.
-- Developed responsive user interfaces using React.js.
-- Built backend functionality using Node.js and Express.js.
-- Worked with MongoDB and REST APIs.
-- Contributed to e-commerce and real-time chat applications.
-- Improved UI performance and application functionality.
+- Developed responsive interfaces using React.js.
+- Worked with Node.js and Express.js.
+- Built and integrated REST APIs.
+- Worked with MongoDB.
+- Contributed to e-commerce and chat application projects.
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Technology (B.Tech)**
+**B.Tech – Artificial Intelligence & Machine Learning**
 
-- Specialization: Artificial Intelligence & Machine Learning
-- Institution: Jodhpur Institute of Engineering & Technology (JIET)
-- Graduation Year: 2026
+Jodhpur Institute of Engineering & Technology (JIET)
+
+- Graduation: 2026
 - CGPA: 8.12
-
----
-
-## 🏆 Certifications
-
-- React & Node.js – JIET Skill Enhancement Program, WsCube Tech.
-- JavaScript – JIET Skill Enhancement Program, WsCube Tech.
-- Machine Learning with Python – Coursera.
-- Data Structures & Algorithms – Coursera.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jhunnaroy&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=jhunnaroy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=jhunnaroy\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
-
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jhunnaroy&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jhunnaroy\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jhunnaroy&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🔥 GitHub Contribution Streak
+## 🔥 Contribution Streak
 
-\<div align="center">
-
-\<img src="[https://streak-stats.demolab.com?user=jhunnaroy&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=jhunnaroy\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
----
-
-## 🐍 Contribution Activity
-
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/jhunnaroy/jhunnaroy/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/jhunnaroy/jhunnaroy/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=jhunnaroy&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jhunnakumar2003/)
 
-\<a href="[https://www.linkedin.com/in/jhunnakumar2003/](https://www.linkedin.com/in/jhunnakumar2003/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" /> \</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/jhunnaroy)
 
-\<a href="[https://github.com/jhunnaroy](https://github.com/jhunnaroy)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" /> \</a>
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/jhunnakumarbth2003/)
 
-\<a href="mailto\:jhunnakumarbth2003\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\<a href="[https://leetcode.com/u/jhunnakumarbth2003/](https://leetcode.com/u/jhunnakumarbth2003/)"> \<img src="[https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" /> \</a>
-
-\</div>
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail)](mailto:jhunnakumarbth2003@gmail.com)
 
 ---
 
-\<div align="center">
+### 💡 "Building real-world solutions through code, one project at a time."
 
-### 💡 Developer Mindset
-
-**"Building real-world solutions, learning new technologies, and growing every day."**
-
-### ⭐ Thanks for visiting my profile !
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=00C4FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00C4FF\&height=100\&section=footer)" />
-
-\</div>
+⭐ Thanks for visiting my profile!
