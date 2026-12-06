@@ -1,148 +1,94 @@
-# 👋 Hi, I'm Jhunna Kumar
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=27&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;AWS+%7C+Linux+%7C+Docker;Always+Learning+New+Technologies)
-
-### 🚀 Full Stack Developer | MERN Stack | Cloud & DevOps
-
-Building modern web applications, scalable backend systems, and exploring cloud technologies.
-
-![Profile Views](https://komarev.com/ghpvc/?username=jhunnaroy&color=blue&style=flat-square)
-![GitHub Followers](https://img.shields.io/github/followers/jhunnaroy?style=flat-square&color=blue)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=32&pause=1000&color=00C4FF&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Jhunna+Kumar;Full+Stack+Developer;MERN+Stack+Developer;Always+Learning+🚀)](https://git.io/typing-svg)
 
 ---
 
-## 👨‍💻 About Me
+# 💡 About Me
+🔹 **Full Stack Developer (MERN)**  
+🔹 Passionate about building **real-world applications & scalable web solutions**  
+🔹 **B.Tech in AIML (2022–2026)** | *CGPA: 8.0*  
+🔹 Strong understanding of **frontend + backend + database systems**  
+🔹 Focused on **problem solving, clean code, and continuous learning**
 
-- 🎓 B.Tech in Artificial Intelligence & Machine Learning from JIET.
-- 📊 CGPA: 8.12
-- 💻 Full Stack Developer specializing in MERN.
-- ☁️ Learning AWS Cloud and DevOps.
-- 🐧 Working with Linux, Docker and Kubernetes.
-- 🔥 Passionate about building real-world applications.
-- 🎯 Always learning and improving my development skills.
-
-📍 West Champaran, Bihar, India
-
-📧 Email: jhunnakumarbth2003@gmail.com
+📍 *West Champaran, Bihar*  
+📩 Email: **jhunnakumarbth2003@gmail.com**  
+🔗 Portfolio (optional): *Add your link here if needed*
 
 ---
 
-\<h2 align="center">🛠️ TECHNICAL SKILLS & TECHNOLOGIES\</h2>
+# ⚒️ Tech Stack
 
-\<p align="center">   \<i>Technologies and tools I use to build modern applications and scalable solutions.\</i> \</p>
+### 🖥️ Programming Languages  
+![C](https://img.shields.io/badge/C-00599C.svg?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C.svg?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB.svg?style=flat&logo=python&logoColor=white)
 
-\<h3 align="center">💻 Programming Languages\</h3> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js](https://skillicons.dev/icons?i=c,cpp,python,js)" /> \</p>
+### 🎨 Frontend Development  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?style=flat&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A.svg?style=flat&logo=react&logoColor=61DAFB)
 
-\<h3 align="center">🎨 Frontend Development\</h3> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,react,redux,tailwind,vite](https://skillicons.dev/icons?i=html,css,react,redux,tailwind,vite)" /> \</p>
+### ⚙️ Backend Development  
+![Node.js](https://img.shields.io/badge/Node.js-43853D.svg?style=flat&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59.svg?style=flat&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571.svg?style=flat)
 
-\<h3 align="center">⚙️ Backend Development\</h3> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-black?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socket.io\&logoColor=white)" /> \</p>
+### 🗄️ Databases  
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248.svg?style=flat&logo=mongodb&logoColor=white)
 
-\<h3 align="center">🗄️ Database & Storage\</h3> \<p align="center">   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" /> \</p>
-
-\<h3 align="center">☁️ Cloud Computing & DevOps\</h3>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,nginx](https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,nginx)" />
-\</p>
-
-\<h3 align="center">🔧 Development Tools\</h3>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,bash](https://skillicons.dev/icons?i=git,github,vscode,postman,bash)" />
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<b>🚀 Full Stack Development | ☁️ Cloud Computing | ⚡ DevOps\</b>
-\</p>
-## 🚀 Featured Projects
-
-### 🛒 Ecommerce Platform
-
-**MERN Stack | React | Node.js | Express | MongoDB**
-
-- Full-stack e-commerce application.
-- JWT authentication and authorization.
-- Product and order management.
-- Shopping cart functionality.
-- Payment gateway integration.
-- Admin dashboard and REST APIs.
-
-🔗 [View Project on GitHub](https://github.com/jhunnaroy/Ecommerce)
-
-### 💬 Real-Time Chat Application
-
-**MERN Stack | Socket.IO | JWT | Cloudinary**
-
-- Real-time one-to-one messaging.
-- Online/offline user status.
-- JWT authentication.
-- Image sharing.
-- Zustand state management.
-
-🔗 [View Project on GitHub](https://github.com/jhunnaroy/Chat-App)
-
-### ☁️ Cloud Cost Optimization Platform
-
-**React | Node.js | MongoDB | AWS SDK**
-
-- Cloud cost monitoring.
-- Idle resource detection.
-- Budget monitoring and alerts.
-- Cloud resource management.
+### 🛠 Tools & Platforms  
+![Git](https://img.shields.io/badge/Git-F05032.svg?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=flat&logo=github&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-black.svg?style=flat&logo=jsonwebtokens&logoColor=white)
 
 ---
 
-## 💼 Experience
+# 🚀 Featured Projects
 
-### MERN Stack Developer Intern — Cognifyz Technologies
-
-📍 Nagpur, Maharashtra
-
-- Developed responsive interfaces using React.js.
-- Worked with Node.js and Express.js.
-- Built and integrated REST APIs.
-- Worked with MongoDB.
-- Contributed to e-commerce and chat application projects.
+### 🛒 Ecommerce Platform  
+🔗 **GitHub:** https://github.com/jhunnaroy/Ecommerce  
+> Full-stack e-commerce system built using MERN stack.  
+> Implemented **JWT authentication, product management, user system, REST APIs**, and deployed using **Render + MongoDB Atlas**.  
+> Enhanced UI with **React Hooks** and **responsive Tailwind CSS**.
 
 ---
 
-## 🎓 Education
-
-**B.Tech – Artificial Intelligence & Machine Learning**
-
-Jodhpur Institute of Engineering & Technology (JIET)
-
-- Graduation: 2026
-- CGPA: 8.12
+### ✍️ Blogar – MERN Blogging Platform  
+> A complete MERN-based blogging system with **authentication, post creation, REST APIs**, and scalable backend architecture.  
+> Fully responsive UI built using **React + Tailwind CSS**.
 
 ---
 
-## 📊 GitHub Statistics
+# 💼 Experience
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jhunnaroy&show_icons=true&theme=tokyonight&hide_border=true)
+### 💻 Web Development Intern — **Cognifyz, Nagpur**  
+📅 *May 2025 – Sept 2025*  
+- Worked on real-world web development tasks.  
+- Built responsive UIs using modern JavaScript and React.  
+- Implemented APIs and optimized front-end performance.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jhunnaroy&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🔥 Contribution Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=jhunnaroy&theme=tokyonight&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jhunnakumar2003/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/jhunnaroy)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/jhunnakumarbth2003/)
-
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail)](mailto:jhunnakumarbth2003@gmail.com)
+### 💻 Web Development Intern — **Arootle Technologies, Jaipur**  
+📅 *May 2024 – July 2024*  
+- Developed cross-platform apps with **React + JavaScript**.  
+- Implemented **real-time features, authentication, performance optimizations**.  
+- Worked in an agile team of 5 improving UI/UX.
 
 ---
 
-### 💡 "Building real-world solutions through code, one project at a time."
+# 🏆 Certifications
+- **React & Node.js** – JIET Skill Enhancement Program, WsCube Tech (2025)  
+- **JavaScript** – JIET Skill Enhancement Program, WsCube Tech (2025)  
+- **Machine Learning with Python** – Coursera (2024)  
+- **Data Structures & Algorithms** – Coursera (2024)
 
-⭐ Thanks for visiting my profile!
+---
+
+# 🔗 Connect with Me  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jhunnakumar2003-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/jhunnakumar2003/)  
+[![GitHub](https://img.shields.io/badge/GitHub-jhunnaroy-black?style=flat&logo=github)](https://github.com/jhunnaroy)  
+[![LeetCode](https://img.shields.io/badge/LeetCode-jhunnakumarbth2003-orange?style=flat&logo=leetcode)](https://leetcode.com/u/jhunnakumarbth2003/)  
+
+---
+
+✨ *“Building real solutions through code.”* 
+ add in this AWS, Linux, Git, Docker, Kubernets
