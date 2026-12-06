@@ -235,7 +235,7 @@ Building modern web applications, scalable backend systems, and exploring cloud 
 
 **"Building real-world solutions, learning new technologies, and growing every day."**
 
-### ⭐ Thanks for visiting my profile!
+### ⭐ Thanks for visiting my profile !
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=00C4FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00C4FF\&height=100\&section=footer)" />
 
