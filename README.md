@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=32&pause=1000&color=00C4FF&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Jhunna+Kumar;Full+Stack+Developer;MERN+Stack+Developer;Always+Learning+🚀)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=32&pause=1000&color=00C4FF&center=true&vCenter=true&width=750&lines=Hi+👋,+I'm+Jhunna+Kumar;Full+Stack+Developer+💻;MERN+Stack+Developer+🚀;DevOps+Engineer+⚙️;AWS+%7C+Linux+%7C+Docker+☁️;Kubernetes+Enthusiast+🐳;Always+Learning+🔥)](https://git.io/typing-svg)
 
 ---
 
